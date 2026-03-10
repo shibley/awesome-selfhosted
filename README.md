@@ -2053,6 +2053,7 @@ _Related: [Blogging Platforms](#blogging-platforms), [Photo Galleries](#photo-ga
 
 _Related: [Monitoring](#monitoring)_
 
+- [API Status Check](https://apistatuscheck.com/) - Real-time status dashboard aggregating 160+ third-party APIs including AI platforms (OpenAI, Anthropic), cloud providers (AWS, Azure, Vercel), payments (Stripe, PayPal), and developer tools (GitHub, Supabase). Includes embeddable status badges and outage history. ([Demo](https://apistatuscheck.com/), [Source Code](https://github.com/shibley/apistatuscheck)) `MIT` `Nodejs`
 - [cState](https://cstate.netlify.app/) - Static status page for hyperfast Hugo. Clean design, minimal JS, super light HTML/CSS, high customization, optional admin panel, read-only API, IE8+. Best used with Netlify, Docker. ([Demo](https://cstate.mnts.lt/), [Source Code](https://github.com/cstate/cstate)) `MIT` `Go`
 - [Gatus](https://gatus.io/) - Automated service health dashboard. ([Demo](https://status.twin.sh), [Source Code](https://github.com/TwiN/gatus)) `Apache-2.0` `Docker/K8S`
 - [kener](https://kener.ing/) - Status page with incident management, easy to use and customize. ([Demo](https://kener.ing/), [Source Code](https://github.com/rajnandan1/kener)) `MIT` `Nodejs/Docker`
